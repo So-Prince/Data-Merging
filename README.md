@@ -1,28 +1,36 @@
-# Data-Merging
-Summary Report by Ofuru Prince Solomon 
+# Sales Data Merging with Excel Power Query
 
-Objective
-To clean, merge, and consolidate sales data from multiple yearly worksheets into a single dataset for easier analysis and reporting.
+A spreadsheet data-preparation project focused on consolidating sales records from multiple yearly worksheets into one analysis-ready dataset.
 
-Tasks Completed
+## Objective
+Combine yearly source tables into a single master table while improving consistency and reducing repetitive manual work.
 
-Converted each yearly dataset into an Excel Table.
-Imported all tables into Power Query.
-Removed duplicate records.
-Removed blank rows.
-Trimmed extra spaces and cleaned text values.
-Standardized data types across all columns.
-Appended all yearly datasets into one master table.
-Loaded the merged dataset into a new worksheet.
+## Workflow documented
+1. Convert each yearly dataset into an Excel Table.
+2. Import the tables into Power Query.
+3. Remove duplicate records and blank rows.
+4. Trim excess spaces and clean text values.
+5. Standardise data types across columns.
+6. Append the yearly tables into one master query.
+7. Load the consolidated dataset into a worksheet.
 
+## Workbook
+- Data Merging.xlsx — workbook containing the source data and merged output.
 
-Benefits
+## Benefits
+- Consolidates multiple periods into one dataset.
+- Improves consistency before analysis.
+- Simplifies reporting.
+- Supports refresh-based updates when source tables change.
 
-Created a single source of truth for all years.
-Improved data quality by removing duplicates and inconsistencies.
-Simplified reporting and future analysis.
-Enabled one-click refresh if the source data changes.
+## How to review
+Open the workbook in Excel and inspect the Power Query steps, source tables, and final appended dataset. Confirm that row counts and key fields reconcile with the original worksheets.
 
-Recommendation
-Continue using Power Query for future datasets so new yearly data can be added simply by loading the new table and refreshing the merged query, rather than repeating manual copy-and-paste steps.
+## Tools
+- Microsoft Excel
+- Power Query
 
+## Author
+Prince Ofuru Solomon — [GitHub](https://github.com/So-Prince)
+
+*The workbook contains the implementation details; validate the query steps and row reconciliation before using the merged data for reporting.*
